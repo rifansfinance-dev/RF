@@ -1,0 +1,7 @@
+{
+  "name": "ريفانس المالية",
+  "description": "منصة الحلول المالية المبتكرة",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
